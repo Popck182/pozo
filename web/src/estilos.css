@@ -1,0 +1,137 @@
+:root {
+  color: #1c1915;
+  background: #f4efe4;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+body {
+  margin: 0;
+}
+
+main {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 4rem;
+}
+
+h1 {
+  margin: 0.25rem 0 0.75rem;
+  font-size: 2.6rem;
+}
+
+h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.35rem;
+}
+
+p {
+  line-height: 1.45;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  background: #1c1915;
+  color: #f4efe4;
+  border: 0;
+  border-radius: 999px;
+  padding: 0.55rem 1rem;
+  cursor: pointer;
+}
+
+button.secundario,
+nav button {
+  background: transparent;
+  color: inherit;
+  border: 1px solid #1c1915;
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: wait;
+}
+
+input {
+  border: 1px solid #1c1915;
+  background: transparent;
+  border-radius: 0.4rem;
+  padding: 0.45rem 0.6rem;
+  width: 6rem;
+}
+
+.red,
+.cuenta,
+.aviso,
+.meta,
+nav,
+.fila,
+.saldo {
+  font-family: "Segoe UI", sans-serif;
+}
+
+.red {
+  margin: 0;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+}
+
+.aviso {
+  color: #8a2b12;
+}
+
+.cuenta,
+.meta {
+  font-size: 0.95rem;
+}
+
+nav {
+  display: flex;
+  gap: 0.5rem;
+  margin: 1.25rem 0;
+}
+
+.panel {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.fila {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.saldo {
+  font-size: 1.8rem;
+  margin: 0.25rem 0 1rem;
+}
+
+.lista {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.85rem;
+}
+
+.lista li {
+  border-top: 1px solid #d9d0c2;
+  padding-top: 0.75rem;
+}
+
+.etiqueta {
+  font-family: "Segoe UI", sans-serif;
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
