@@ -52,4 +52,8 @@ npm run dev
 
 El token es el SAC de USDC: `CBIELTK6YBZJU5UP2WWQEUCYKLPU6AUNZ2BQ4WWFEIE3USCIHMXQDAMA`.
 
-El id del contrato se anota aquí cuando queda desplegado.
+`CD423QHG7JWGOTVHHEKY6GVETKORAOLST4LT54FFH34XUXSAGXQDSOXY`
+
+[Contrato en Stellar Expert](https://stellar.expert/explorer/testnet/contract/CD423QHG7JWGOTVHHEKY6GVETKORAOLST4LT54FFH34XUXSAGXQDSOXY)
+
+[Transacción de despliegue](https://stellar.expert/explorer/testnet/tx/39ad78f9bae435ef7923ee7f15571b3562128f8e570778ced9faf042febb83ed)

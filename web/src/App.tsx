@@ -35,6 +35,7 @@ export function App() {
   const [mio, setMio] = useState<bigint | null>(null);
   const [monto, setMonto] = useState("1");
   const [horas, setHoras] = useState("24");
+  const [listo, setListo] = useState(false);
 
   const cargar = useCallback(async (publica: string) => {
     if (!hayContrato()) return;
@@ -49,6 +50,7 @@ export function App() {
     setSaldo(caja);
     setDecimales(dec);
     if (publica) setMio(await leerSaldo(publica));
+    setListo(true);
   }, []);
 
   useEffect(() => {
@@ -150,6 +152,8 @@ export function App() {
       </nav>
       {!hayContrato() ? (
         <p>El contrato todavía no está desplegado en Testnet.</p>
+      ) : !listo ? (
+        aviso ? null : <p>Leyendo el contrato…</p>
       ) : vista === "claro" ? (
         <Transparencia decimales={decimales} saldo={saldo} movimientos={movimientos} />
       ) : (

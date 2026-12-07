@@ -213,9 +213,12 @@ function funciones(nombre: string): string[] {
 type TxExpert = { hash: string; ts: number; funcion: string };
 
 async function leerTransacciones(): Promise<TxExpert[]> {
-  const respuesta = await fetch(
-    `${EXPERT_API}/tx?account=${CONTRATO_ID}&limit=20&order=asc`,
-  );
+  let respuesta: Response;
+  try {
+    respuesta = await fetch(`${EXPERT_API}/tx?account=${CONTRATO_ID}&limit=20&order=asc`);
+  } catch {
+    return [];
+  }
   if (!respuesta.ok) return [];
   const datos = (await respuesta.json()) as {
     _embedded?: { records?: Array<{ hash?: string; ts?: number; body?: string }> };
